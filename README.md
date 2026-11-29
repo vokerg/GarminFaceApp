@@ -34,17 +34,19 @@ All images are exports from the Garmin fēnix 7X simulator. DEMO marks synthetic
 
 ## On-watch settings
 
-Open **Customize → Layout** to switch designs. **Accent Color** and **Gauge Color** each offer eight choices and apply across layouts when selected. Each layout has its own defaults.
+**Customize** lists **Layout**, **Accent Color**, **Gauge Color**, **Primary Sport**, **Secondary Sport**, and **Tertiary Sport** directly. Select any setting, then press **UP** or **DOWN** to preview each choice on the watch face. Press **START** to save or **BACK** to discard the preview.
 
-**Customize → Activity Order** sets the primary, secondary, and tertiary sports across all layouts. Run, Bike, and Swim start in that order. Selecting a sport already in another slot swaps the two. [Activity Order menu](docs/reviews/layouts/activity-order.png) · [Bike as the primary sport](docs/reviews/layouts/track-ring-bike-primary.png)
+Color choices apply across layouts once changed. Each layout supplies its own default colors. The sport slots default to Run, Bike, and Swim. Choosing a sport that already occupies another slot swaps the two, and the preview shows both moves.
 
 <table>
   <tr>
-    <td align="center"><img src="docs/reviews/layouts/customize.png" alt="Customize menu with the current layout" width="200"><br>Customize</td>
-    <td align="center"><img src="docs/reviews/layouts/layout-menu.png" alt="Layout picker showing Ember and Field Compass" width="200"><br>Layout picker</td>
-    <td align="center"><img src="docs/reviews/two-colors-cyan-blue.png" alt="Ember with cyan accents and blue rings" width="200"><br>Ember in cyan and blue</td>
+    <td align="center"><img src="docs/reviews/customize/menu-top.png" alt="Customize menu with Layout and Accent Color" width="200"><br>Customize</td>
+    <td align="center"><img src="docs/reviews/customize/layout-field-compass.png" alt="Field Compass rendered while editing Layout" width="200"><br>Layout preview</td>
+    <td align="center"><img src="docs/reviews/customize/accent-after.png" alt="Watch face showing the proposed accent color" width="200"><br>Accent preview</td>
   </tr>
 </table>
+
+[Simulator review](docs/reviews/2026-11-29-live-customize.md)
 
 <details>
 <summary>More simulator captures and earlier designs</summary>

@@ -12,10 +12,10 @@ class FaceRenderer {
 
     function initialize() {}
 
-    function render(dc as Dc, data as Dictionary, layout as Number) as Void {
-        _accent = FaceColors.color(FaceColors.ACCENT, layout);
-        _gauge = FaceColors.color(FaceColors.RING, layout);
-        _sportOrder = SportOrder.selected();
+    function render(dc as Dc, data as Dictionary, accent as Number, gauge as Number, order as Array<Number>) as Void {
+        _accent = FaceColors.PALETTE[accent][1];
+        _gauge = FaceColors.PALETTE[gauge][1];
+        _sportOrder = order;
         dc.setColor(BLACK, BLACK);
         dc.clear();
         draw(dc, data);

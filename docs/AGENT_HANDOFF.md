@@ -20,7 +20,7 @@ Canonical code is in `source/`, with separate `data/live` and generated preview 
 
 SDK 9.3.0, Java 21, Monkey C extension and `fenix7x` definition are installed. `./scripts/ciq doctor`, `build`, `preview-build populated`, `preview-run`, `run` and `test` are the working entry points. Four semantic/hit-region tests pass. Build and preview compile without warnings. SDK test runner can exit 1 despite PASSED. The script requires an explicit fresh nonempty zero-failure report.
 
-The standard build keeps the original app ID and opens on Ember by default. **Customize → Layout** selects among nine layouts. The gallery, settings checks and separately installable profile keys are in the [layout review](reviews/2026-11-24-layout-concepts.md). A simulator long-press did not visibly launch a native app, so physical shortcut behavior is **not yet verified**.
+The standard build keeps the original app ID and opens on Ember by default. **Customize → Layout** selects among nine layouts. The Customize list also gives direct access to both colors and all three sport slots. UP and DOWN update the live face preview, START saves, and BACK discards. See the [customization review](reviews/2026-11-29-live-customize.md). The gallery, settings checks and separately installable profile keys are in the [layout review](reviews/2026-11-24-layout-concepts.md). A simulator long-press did not visibly launch a native app, so physical shortcut behavior is **not yet verified**.
 
 The main revival and padding/shortcut fixes were pushed and fast-forward merged into `main`, through implementation commit `96f810f`. Subsequent documentation commits record this installation.
 

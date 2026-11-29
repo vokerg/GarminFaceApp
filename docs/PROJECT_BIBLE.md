@@ -88,3 +88,5 @@ Physical deployment milestone (2026-11-15): live PRG transferred as `GARMIN/Apps
 The owner requested two independent on-watch colors. Accent Color defaults to orange and covers the hours, colored labels and bezel ticks. Ring Color defaults to gold and covers the steps, HR and outer battery gauges. Each gauge has a thin track and a thicker progress arc in the same color. See the [two-color simulator review](reviews/2026-11-24-two-colors.md).
 
 The standard app includes eight alternate layouts under **Customize → Layout**. Their renderers share the data adapter and metric formatting, and the selected layout is saved by stable ID. The color menu now labels the second setting **Gauge Color**. Ember remains the default. See the [layout review](reviews/2026-11-24-layout-concepts.md).
+
+Customize exposes Layout, Accent Color, Gauge Color, and the three sport slots at one level. Each editor uses the production renderer to preview prospective settings as the user cycles through options. START saves and BACK discards. See the [live customization review](reviews/2026-11-29-live-customize.md).

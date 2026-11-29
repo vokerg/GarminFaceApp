@@ -22,8 +22,4 @@ module FaceColors {
         }
         return key.equals(RING) ? FaceLayouts.GAUGES[layout] : FaceLayouts.ACCENTS[layout];
     }
-
-    function color(key as String, layout as Number) as Number {
-        return PALETTE[selectedIndex(key, layout)][1];
-    }
 }
